@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 510d191c114bcc3429dd3712f1cb7a24, type: 3}
+  m_Name: Crawler Spawner_Easy
+  m_EditorClassIdentifier: 
+  enemyPrefab: {fileID: 6538582316140785845, guid: 3713ec89f0c09644aa1f957690c00a63,
+    type: 3}
+  maxSpawnedUnits: 6
+  secondsBetweenSpawns: 3
+  minSpawnDistanceFromPlayer: 5
+  difficultyValue: 1
